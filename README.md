@@ -1,6 +1,4 @@
-# AscentLabs_PitchIt
-A responsive landing page for Cloudlet, a smart floating desk cloud gadget, built using HTML and CSS. Features include interactive mood themes, product features, pricing plans, customer reviews, and a modern responsive design.
-
+.
 # Cloudlet - Better Weather for Your Desk
 
 This is a landing page project I created using HTML and CSS. It is designed to showcase a fictional smart desk gadget called Cloudlet, a floating cloud device that provides soft lighting, a gentle breeze, and relaxing sounds to make a workspace more comfortable.
