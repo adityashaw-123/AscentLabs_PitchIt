@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloudlet - Better weather for your desk</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:ital,wght@1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <input type="radio" name="mood" id="mood-sky" class="hidden-input" checked>
+  <input type="radio" name="mood" id="mood-warm" class="hidden-input">
+  <input type="radio" name="mood" id="mood-fresh" class="hidden-input">
+  <input type="radio" name="mood" id="mood-rain" class="hidden-input">
+
+  <input type="radio" name="plan" id="plan-basic" class="hidden-input" checked>
+  <input type="radio" name="plan" id="plan-bundle" class="hidden-input">
+
+  <div class="page">
+
+    <header class="navbar" id="home">
+      <div class="container nav-content">
+        <a href="#home" class="logo">
+          <span class="logo-icon">☁</span>
+          <span>Cloudlet</span>
+        </a>
+
+        <input type="checkbox" id="menu-toggle" class="hidden-input">
+        <label for="menu-toggle" class="menu-btn">☰</label>
+
+        <nav class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#details">Details</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#pricing" class="btn btn-primary btn-small">Pre-order</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+
+      <section class="hero">
+        <div class="container hero-grid">
+
+          <div class="hero-text">
+            <span class="badge">New Gadget · Coming Soon</span>
+            <h1>
+              Cloudlet.
+              <span class="tagline">Your desk finally gets <em>good weather.</em></span>
+            </h1>
+            <p class="hero-desc">
+              A small floating desk cloud that softens harsh lights, sends a
+              cool gentle breeze, and hides noisy room sounds so you can focus
+              in peace.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#pricing" class="btn btn-primary">Buy now — $149 →</a>
+              <a href="#features" class="btn btn-light">See features</a>
+            </div>
+
+            <p class="hero-small-info">
+              60-day free trial &nbsp;•&nbsp; Super quiet (14 dB) &nbsp;•&nbsp; No app needed
+            </p>
+          </div>
+
+          <div class="hero-image-side">
+            <div class="hero-card">
+              <div class="hero-img-box">
+                <img src="assets/hero-cloudlet.jpg" alt="Cloudlet white cloud gadget floating on a desk">
+                <div class="img-tint"></div>
+
+                <div class="mood-status status-sky">
+                  <strong>Clear Sky</strong>
+                  <span>21.5 °C · Bright light</span>
+                </div>
+                <div class="mood-status status-warm">
+                  <strong>Warm Glow</strong>
+                  <span>22.5 °C · Soft sunset light</span>
+                </div>
+                <div class="mood-status status-fresh">
+                  <strong>Cool Mist</strong>
+                  <span>20.0 °C · Fresh air</span>
+                </div>
+                <div class="mood-status status-rain">
+                  <strong>Soft Rain</strong>
+                  <span>19.5 °C · Light rain sound</span>
+                </div>
+              </div>
+
+              <div class="mood-buttons">
+                <label for="mood-sky" class="mood-label label-sky">Clear Sky</label>
+                <label for="mood-warm" class="mood-label label-warm">Warm Glow</label>
+                <label for="mood-fresh" class="mood-label label-fresh">Cool Mist</label>
+                <label for="mood-rain" class="mood-label label-rain">Soft Rain</label>
+              </div>
+            </div>
+
+            <p class="mood-note note-sky">Bright daylight and a soft breeze for clear focus.</p>
+            <p class="mood-note note-warm">Warm evening light that is easy on your eyes.</p>
+            <p class="mood-note note-fresh">Cool light mist to refresh dry room air.</p>
+            <p class="mood-note note-rain">Soft rain sound that blocks loud background noise.</p>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="brand-bar">
+        <div class="container brand-bar-inner">
+          <span class="brand-bar-title">Featured in</span>
+          <div class="brand-list">
+            <span>GoodDesk</span>
+            <span>MonoForm</span>
+            <span>Calm Daily</span>
+            <span>Quiet Lab</span>
+            <span>SoftGoods</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="features" id="features">
+        <div class="container">
+          <div class="section-head">
+            <span class="small-heading">Features</span>
+            <h2>Made for people, not boring offices.</h2>
+            <p>
+              Three simple tools built inside one cute floating cloud, so your
+              desk feels calm all day long.
+            </p>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-img bg-peach">
+              <img src="assets/feature-light.jpg" alt="Cloudlet glowing with warm soft light on a wooden desk">
+            </div>
+            <div class="feature-text">
+              <span class="tag-pill">01 · Smart Light</span>
+              <h3>No more tired eyes at 3 PM.</h3>
+              <p>
+                Strong ceiling lights can give you a headache fast. Cloudlet
+                slowly changes light through the day—bright in the morning, soft
+                and warm in the evening.
+              </p>
+              <ul class="check-list">
+                <li>Soft frosted glass stops screen glare</li>
+                <li>Gets gently dimmer to remind you to take breaks</li>
+                <li>Feels like real window light in dark rooms</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="feature-item reverse">
+            <div class="feature-img bg-sky">
+              <img src="assets/feature-breeze.jpg" alt="Cloudlet giving off light cool mist near a sunny window">
+            </div>
+            <div class="feature-text">
+              <span class="tag-pill">02 · Cool Breeze</span>
+              <h3>Fresh air right at your desk.</h3>
+              <p>
+                Room too hot or AC too dry? Cloudlet sends out a light,
+                fan-free breeze that cools the air near your face by up to
+                2.5 °C without blowing your papers away.
+              </p>
+              <ul class="check-list">
+                <li>Fine cool mist fixes dry AC air quietly</li>
+                <li>Optional natural scents: Rain, Cedar, Clean Linen</li>
+                <li>Zero messy air blasts, even on high</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-img bg-sage">
+              <img src="assets/feature-sound.jpg" alt="Smooth round ceramic dial next to Cloudlet on a desk">
+            </div>
+            <div class="feature-text">
+              <span class="tag-pill">03 · Sound &amp; Control</span>
+              <h3>Block noise without headphones.</h3>
+              <p>
+                Don't want heavy headphones on your ears all day? Soft rain and
+                wind sounds come from every side to cover loud chats and typing.
+                Just turn the smooth round dial—no phone or app needed.
+              </p>
+              <ul class="check-list">
+                <li>Turn right for fresh breeze, left for soft rain</li>
+                <li>Double-tap the dial to dim the light quickly</li>
+                <li>Charges easily on its stone base</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="details" id="details">
+        <div class="container">
+          <div class="section-head small-gap">
+            <span class="small-heading">Why it's great</span>
+            <h2>Simple details that matter.</h2>
+          </div>
+
+          <div class="cards-three">
+            <div class="info-card">
+              <div class="card-num">14 dB</div>
+              <h3>Super quiet</h3>
+              <p>It floats with magnets instead of a loud motor, so you only hear the soft sounds you pick.</p>
+            </div>
+
+            <div class="info-card">
+              <div class="card-num">18 hrs</div>
+              <h3>Long battery</h3>
+              <p>Keep it floating on the desk base, or pick it up and take it to your bed or study table.</p>
+            </div>
+
+            <div class="info-card">
+              <div class="card-num">0 apps</div>
+              <h3>No setup headache</h3>
+              <p>No Bluetooth pairing, no passwords, no updates. Just turn the dial and enjoy calm air.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pricing" id="pricing">
+        <div class="container">
+          <div class="section-head">
+            <span class="small-heading">Pricing</span>
+            <h2>Choose your Cloudlet.</h2>
+            <p>Comes in an eco-friendly paper box with a 60-day easy return promise.</p>
+
+            <div class="plan-toggle">
+              <label for="plan-basic" class="toggle-item toggle-basic">Device only</label>
+              <label for="plan-bundle" class="toggle-item toggle-bundle">+ Scent Kit (Save 15%)</label>
+            </div>
+          </div>
+
+          <div class="cards-three">
+
+            <div class="price-card">
+              <h3>Breeze Mini</h3>
+              <p class="price-sub">Small desk version for bedrooms and study tables.</p>
+              <div class="price-box">
+                <span class="cost cost-basic">$79</span>
+                <span class="cost cost-bundle">$99</span>
+                <span class="cost-note cost-basic">one-time</span>
+                <span class="cost-note cost-bundle">with 2 scent bottles</span>
+              </div>
+              <ul class="price-list">
+                <li>Small white cloud orb</li>
+                <li>Soft warm &amp; cool light</li>
+                <li>Light desk breeze</li>
+                <li>12-hour USB-C battery</li>
+                <li>1-year warranty</li>
+              </ul>
+              <a href="#join" class="btn btn-light btn-full">Choose Mini</a>
+            </div>
+
+            <div class="price-card featured">
+              <span class="pop-badge">Most Popular</span>
+              <h3>Cloudlet One</h3>
+              <p class="price-sub">The full floating cloud with dial and rain sounds.</p>
+              <div class="price-box">
+                <span class="cost cost-basic">$149</span>
+                <span class="cost cost-bundle">$179</span>
+                <span class="cost-note cost-basic">one-time</span>
+                <span class="cost-note cost-bundle">with 4 scent bottles</span>
+              </div>
+              <ul class="price-list">
+                <li>Floating magnetic Cloudlet orb</li>
+                <li>Stone charging dock</li>
+                <li>Smooth round control dial</li>
+                <li>Soft rain &amp; wind sounds</li>
+                <li>Cool mist &amp; scent diffuser</li>
+                <li>2-year warranty</li>
+              </ul>
+              <a href="#join" class="btn btn-primary btn-full">Choose Cloudlet One</a>
+            </div>
+
+            <div class="price-card">
+              <h3>Sky Studio</h3>
+              <p class="price-sub">Two matching clouds for shared rooms or big desks.</p>
+              <div class="price-box">
+                <span class="cost cost-basic">$269</span>
+                <span class="cost cost-bundle">$315</span>
+                <span class="cost-note cost-basic">one-time</span>
+                <span class="cost-note cost-bundle">with 8 scent bottles</span>
+              </div>
+              <ul class="price-list">
+                <li>Two floating Cloudlet One orbs</li>
+                <li>Two docks and two dials</li>
+                <li>Syncs mood across both desks</li>
+                <li>Fast shipping</li>
+                <li>3-year warranty</li>
+              </ul>
+              <a href="#join" class="btn btn-light btn-full">Choose Sky Studio</a>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews" id="reviews">
+        <div class="container">
+          <div class="section-head">
+            <span class="small-heading">Reviews</span>
+            <h2>What early users say.</h2>
+          </div>
+
+          <div class="cards-three">
+            <div class="review-card">
+              <p class="stars">★★★★★</p>
+              <p class="review-text">
+                "My office was always freezing cold or way too hot. Cloudlet
+                fixed my corner in one day. Now my friends want a floating cloud
+                too."
+              </p>
+              <div class="person">
+                <span class="avatar sky">MP</span>
+                <div>
+                  <strong>Maya Patel</strong>
+                  <span>Designer, Bengaluru</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="review-card">
+              <p class="stars">★★★★★</p>
+              <p class="review-text">
+                "I bought it just because it floats. Then my evening headaches
+                stopped and I haven't used my loud desk fan in weeks."
+              </p>
+              <div class="person">
+                <span class="avatar peach">TH</span>
+                <div>
+                  <strong>Toby Halvorsen</strong>
+                  <span>Sound Engineer, Oslo</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="review-card">
+              <p class="stars">★★★★★</p>
+              <p class="review-text">
+                "No app at all made me so happy. I turned the dial to Soft Rain
+                while studying and actually finished all my notes on time."
+              </p>
+              <div class="person">
+                <span class="avatar sage">NC</span>
+                <div>
+                  <strong>Nadia Chen</strong>
+                  <span>Student, Melbourne</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="review-card">
+              <p class="stars">★★★★★</p>
+              <p class="review-text">
+                "My cat keeps staring at the floating cloud like it's magic, and
+                I get nice warm sunlight even on cloudy Tuesdays."
+              </p>
+              <div class="person">
+                <span class="avatar lavender">RK</span>
+                <div>
+                  <strong>Rohan Kulkarni</strong>
+                  <span>Architect, Pune</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="review-card">
+              <p class="stars">★★★★★</p>
+              <p class="review-text">
+                "We put Sky Studio on two desks in our small room. Nobody fights
+                over opening the window anymore."
+              </p>
+              <div class="person">
+                <span class="avatar sky">EO</span>
+                <div>
+                  <strong>Elena Ortega</strong>
+                  <span>Team Lead, Madrid</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="review-card">
+              <p class="stars">★★★★★</p>
+              <p class="review-text">
+                "The Clean Linen scent is so light and fresh. My messy study
+                table suddenly feels like a calm hotel room."
+              </p>
+              <div class="person">
+                <span class="avatar peach">DB</span>
+                <div>
+                  <strong>Devon Brooks</strong>
+                  <span>Developer, Toronto</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="join-section" id="join">
+        <div class="container">
+          <div class="join-box">
+            <span class="small-heading">Early Access</span>
+            <h2>Want better weather at your desk?</h2>
+            <p>
+              Join our email list to know the day Cloudlet launches. No spam,
+              just one simple email.
+            </p>
+
+            <form class="join-form" action="#join" method="get">
+              <input type="email" name="email" placeholder="Enter your email" required>
+              <button type="submit" class="btn btn-primary">Save my spot</button>
+            </form>
+            <p class="tiny-note">No payment needed today.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-about">
+          <a href="#home" class="logo">
+            <span class="logo-icon">☁</span>
+            <span>Cloudlet</span>
+          </a>
+          <p>
+            A small floating cloud that brings calm light, cool air, and soft
+            sound to your desk.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="#features">Features</a>
+          <a href="#details">Details</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#reviews">Reviews</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Scents</h4>
+          <a href="#pricing">Rainwater</a>
+          <a href="#pricing">Cedar Wood</a>
+          <a href="#pricing">Clean Linen</a>
+          <a href="#pricing">Fresh Lemon</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Help</h4>
+          <a href="#join">Pre-order</a>
+          <a href="#pricing">60-Day Trial</a>
+          <a href="mailto:hello@cloudlet.example">hello@cloudlet.example</a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <span class="weather-pill">Today's mood: 21.5 °C · Calm &amp; Bright</span>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
